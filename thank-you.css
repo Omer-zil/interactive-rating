@@ -1,0 +1,36 @@
+body{
+    background-color: hsl(216, 12%, 8%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+    color: hsl(0, 0%, 100%); 
+    padding: 20px; 
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.display-design{
+    background-color: hsl(213, 19%, 18%);
+    width:auto;
+    height: auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+.result{
+    border-radius: 15px;
+    padding: 10px;
+    color: hsl(25, 97%, 53%);
+    background-color: hsl(213, 16%, 24%);
+    margin-top: 10px;
+}
+.description{
+    width: 280px;
+    color: hsl(217, 12%, 63%);
+    font-size: 13px;
+}
+img{
+    height: 60px;
+}
